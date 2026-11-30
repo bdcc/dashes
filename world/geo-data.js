@@ -629,6 +629,7 @@ export const LOCATION_ALIASES = {
     'nashville, tn': 'atlanta',
     'nevada': 'usa',
     'nevada; remote - california; remote - colorado; remote - oregon; remote - washington': 'us-remote',
+    'new delhi': 'delhi',
     'new jersey': 'usa',
     'new jersey; new york city, new york; remote - new york': 'nyc',
     'new york - new york': 'nyc',
