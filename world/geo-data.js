@@ -528,7 +528,6 @@ export const LOCATION_ALIASES = {
     'johannesburg': 'south-africa',
     'johannesburg, , south africa': 'south-africa',
     'jp-tokyo': 'tokyo',
-    'kalang avenue, singapore, singapore': 'singapore',
     'korea': 'korea',
     'kr-seoul': 'seoul',
     'krakow': 'poland',
